@@ -112,6 +112,18 @@
       "contentDigest": "d8594a357745680a5203ceb450eafe80405fc4d6206a8af8f821b75d63123e44",
       "providerUserMessageId": "01a04407-f270-7820-ba15-499b28dd2ee2",
       "providerAssistantMessageId": "522fab35-7e03-4d93-b092-b6cc815674c0"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "msg-1787885904227-ommaktx",
+      "userTurnOrdinal": 1,
+      "state": "staged",
+      "localMessageId": "msg-1787885904017-b3zlez2",
+      "timestamp": 1787885904017,
+      "rawDisplayText": "skills",
+      "canonicalText": "skills",
+      "images": [],
+      "contentDigest": "be00284d765086e7f56496a6897678f792403b47cc1919a69384bf5fedf7ce52"
     }
   ]
 }
